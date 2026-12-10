@@ -2,4 +2,4 @@ from unicodedata import normalize
 
 
 def normalize_label(label: str) -> str:
-    return normalize("NFC", label.strip().upper())
+    return normalize("NFC", " ".join(label.split()).upper())
